@@ -1,0 +1,125 @@
+.welcome-container {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background: linear-gradient(120deg, #e0f7fa 0%, #f8fffc 100%);
+    padding: 2.5rem 1rem 1rem 1rem;
+}
+
+.welcome-hero {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.welcome-hero h1 {
+    font-size: 2.5rem;
+    color: #185a9d;
+    margin-bottom: 0.7rem;
+    font-family: 'Exo 2', sans-serif;
+}
+
+.welcome-hero p {
+    font-size: 1.15rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+.welcome-btn {
+    background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%);
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    padding: 0.7rem 2rem;
+    font-size: 1.1rem;
+    font-family: 'Exo 2', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    box-shadow: 0 2px 8px rgba(67,206,162,0.08);
+}
+
+.welcome-btn:hover {
+    background: linear-gradient(90deg, #185a9d 0%, #43cea2 100%);
+    transform: translateY(-2px) scale(1.04);
+}
+.welcome-btn-group {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.imc-btn {
+    background: linear-gradient(90deg, #ffe082 0%, #43cea2 100%);
+    color: #185a9d;
+    font-weight: bold;
+}
+
+.imc-btn:hover {
+    background: linear-gradient(90deg, #43cea2 0%, #ffe082 100%);
+    color: #185a9d;
+}
+
+.welcome-highlights {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 900px;
+}
+
+.highlight {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(24,90,157,0.07);
+    padding: 1.5rem 1.2rem;
+    flex: 1 1 220px;
+    min-width: 220px;
+    max-width: 270px;
+    margin: 0.5rem;
+    text-align: center;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.highlight:hover {
+    box-shadow: 0 4px 20px rgba(67,206,162,0.13);
+    transform: translateY(-4px) scale(1.03);
+}
+
+.highlight-icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.highlight h3 {
+    color: #185a9d;
+    margin-bottom: 0.4rem;
+    font-size: 1.2rem;
+    font-family: 'Exo 2', sans-serif;
+}
+
+.highlight p {
+    color: #444;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .welcome-highlights {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.2rem;
+    }
+    .highlight {
+        max-width: 95vw;
+    }
+    .welcome-hero h1 {
+        font-size: 2rem;
+    }
+}

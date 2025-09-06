@@ -1,0 +1,114 @@
+.consejos-container {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(120deg, #f8fffc 0%, #e0f7fa 100%);
+    padding: 2.5rem 1rem 1rem 1rem;
+}
+
+.consejos-title {
+    font-size: 2.1rem;
+    color: #185a9d;
+    margin-bottom: 0.5rem;
+    font-family: 'Exo 2', sans-serif;
+    text-align: center;
+}
+
+.consejos-subtitle {
+    color: #388e7d;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-family: 'Exo 2', sans-serif;
+}
+
+.consejos-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    width: 100%;
+    max-width: 1100px;
+}
+
+.consejo-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(24,90,157,0.07);
+    padding: 1.5rem 1.2rem;
+    flex: 1 1 220px;
+    min-width: 220px;
+    max-width: 270px;
+    margin: 0.5rem;
+    text-align: center;
+    transition: box-shadow 0.2s, transform 0.2s;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.6s forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.consejo-card:hover {
+    box-shadow: 0 4px 20px rgba(67,206,162,0.13);
+    transform: translateY(-4px) scale(1.03);
+}
+
+.consejo-icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.consejo-card h3 {
+    color: #185a9d;
+    margin-bottom: 0.4rem;
+    font-size: 1.15rem;
+    font-family: 'Exo 2', sans-serif;
+}
+
+.consejo-card p {
+    color: #444;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.consejos-btn {
+    margin-top: 2.5rem;
+    background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%);
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    padding: 0.7rem 2rem;
+    font-size: 1.1rem;
+    font-family: 'Exo 2', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    box-shadow: 0 2px 8px rgba(67,206,162,0.08);
+}
+
+.consejos-btn:hover {
+    background: linear-gradient(90deg, #185a9d 0%, #43cea2 100%);
+    transform: translateY(-2px) scale(1.04);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .consejos-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.2rem;
+    }
+    .consejo-card {
+        max-width: 95vw;
+    }
+    .consejos-title {
+        font-size: 1.5rem;
+    }
+}
